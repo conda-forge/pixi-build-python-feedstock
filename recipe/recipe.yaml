@@ -2,7 +2,7 @@
 context:
   name: pixi-build-python
   crate_name: pixi_build_python
-  version: "0.8.8"
+  version: "0.8.9"
 
 package:
   name: ${{ name }}
@@ -11,10 +11,10 @@ package:
 source:
   url: https://github.com/prefix-dev/pixi/archive/refs/tags/${{ name }}-v${{ 
     version }}.tar.gz
-  sha256: 30a504c08b3b9e47be567ebb18bc3786a1d1500a6bd2089dad1f0654ddb281a2
+  sha256: e047ff16415fe85937c405ebd5254fcbbca146f5b836fa63bd807f74e8c5f5d4
 
 build:
-  number: 1
+  number: 0
   script:
     env:
       # Use cmake to build aws-lc-sys, because conda's CFLAGS inject -O2 which
